@@ -1,0 +1,80 @@
+:root {
+    --accent: #6c5ce7;
+    --danger: #ff7675;
+    --bg: #dfe6e9;
+    --dark: #2d3436;
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background: var(--bg);
+    color: var(--dark);
+    padding: 20px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    margin-bottom: 25px;
+}
+
+.user-info .badge {
+    padding: 15px;
+    background: #f1f2f6;
+    border-radius: 10px;
+    border-left: 5px solid var(--accent);
+}
+
+.form-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+button {
+    padding: 10px 20px;
+    background: var(--accent);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.store-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+.store-table th, .store-table td {
+    text-align: left;
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.store-table input {
+    width: 60px;
+    padding: 5px;
+}
+
+.btn-del {
+    background: var(--danger);
+    padding: 5px 10px;
+    font-size: 12px;
+}
+
+.mt { margin-top: 20px; }
